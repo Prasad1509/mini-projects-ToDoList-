@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 # Store tasks in a list
 tasks = []
-
+                                                                                     
 @app.route('/')
 def index():
     return render_template('index.html', tasks=tasks)
