@@ -17,7 +17,7 @@ def add():
 
 @app.route('/delete/<int:index>')
 def delete(index):
-    tasks.pop(index)
+    tasks.pop(index)                                          
     return redirect('/')
 
 if __name__ == '__main__':
